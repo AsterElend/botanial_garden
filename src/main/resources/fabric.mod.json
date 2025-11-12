@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "botanial_garden",
+	"version": "${version}",
+	"name": "Botanial_Garden",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/botanial_garden/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"adapter": "kotlin",
+				"value": "aster.botanial_garden.Botanial_Garden"
+			},
+			"aster.botanial_garden.Botanial_Garden"
+		],
+		"fabric-datagen": [
+			"aster.botanial_garden.Botanial_GardenDataGenerator"
+		]
+	},
+	"mixins": [
+		"botanial_garden.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"fabric-language-kotlin": ">=1.10.8+kotlin.1.9.0"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
